@@ -1,5 +1,5 @@
 
-package com.example._764sinisteralarm
+package com.example.764sinisteralarm
 
 import android.app.*
 import android.content.*
